@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katla Vishal — Game Developer & Graphic Designer</title>
+    <style>
+        body { margin:0; font-family:Arial, sans-serif; background:#121212; color:#e5e5e5; }
+        header { background: #1f1f1f; padding:28px 0; color:white; }
+        .container { width:90%; max-width:1100px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+        .brand { display:flex; flex-direction:column; gap:6px; }
+        .name { font-size:22px; font-weight:800; margin:0; color:#0ef; }
+        .subtitle { font-size:13px; opacity:0.8; margin:0; }
+        nav { display:flex; gap:14px; }
+        nav a { color:#0ef; text-decoration:none; font-weight:bold; font-size:14px; }
+        nav a:hover { text-decoration:underline; }
+        .hero { padding:60px 0; }
+        .hero-title { font-size:36px; font-weight:bold; color:#0ef; }
+        .hero-subtext { margin-top:15px; font-size:18px; color:#aaa; }
+        .projects { padding:40px 0; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+        .card { background:#1e1e1e; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.5); overflow:hidden; transition:0.25s; }
+        .card:hover { transform: translateY(-3px); }
+        .card-body { padding:15px; }
+        .badge { display:inline-block; padding:3px 7px; background:#0ef3; border-radius:5px; margin-right:5px; font-size:12px; color:#000; }
+        .tilebreaker { padding:40px 0; }
+        .tilebreaker-card { background:#0e0e0e; padding:20px; border-left:6px solid #f39c12; border-radius:8px; }
+        .tilebreaker-card h3 { color:#f39c12; font-size:22px; margin-bottom:8px; }
+        .tile-btn { display:inline-block; margin-top:10px; background:#f39c12; color:#121212; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:bold; }
+        .tile-btn:hover { opacity:0.85; }
+        .tile-badge { background:#f9e0b2; color:#121212; }
+        .contact { padding:40px 0; }
+        .contact a { color:#0ef; font-weight:bold; }
+        footer { background:#1f1f1f; color:white; padding:30px 0; margin-top:30px; }
+        @media (max-width:700px) {
+            .container { flex-direction:column; align-items:flex-start; }
+            nav { flex-wrap:wrap; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="brand">
+            <h1 class="name">Katla Vishal</h1>
+            <p class="subtitle">Game Developer • Graphic Designer • 3D Animator</p>
+        </div>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#tilebreaker">Tile Breaker</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="container hero">
+    <div>
+        <h2 class="hero-title">3D Games, Animations & Interactive Designs</h2>
+        <p class="hero-subtext">I create immersive games, 3D models, animations, and interactive designs using Blender, Unity, and cutting-edge graphics techniques.</p>
+    </div>
+</section>
+
+<section id="projects" class="container projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="card-body">
+                <h3>3D Racing Adventure</h3>
+                <p>High-speed 3D racing game with procedurally generated tracks and realistic car physics.</p>
+                <span class="badge">Unity</span>
+                <span class="badge">3D</span>
+                <span class="badge">Physics</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3>Animated Character Series</h3>
+                <p>Fully rigged and animated 3D characters for games and cinematic cutscenes.</p>
+                <span class="badge">Blender</span>
+                <span class="badge">Animation</span>
+                <span class="badge">Rigging</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3>Fantasy Game Environment</h3>
+                <p>Design and render of interactive 3D landscapes for adventure games.</p>
+                <span class="badge">Blender</span>
+                <span class="badge">3D Modeling</span>
+                <span class="badge">Texturing</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3>Game Branding & Logos</h3>
+                <p>Custom logos and visual branding for indie games and studios.</p>
+                <span class="badge">Graphic Design</span>
+                <span class="badge">Illustrator</span>
+                <span class="badge">Photoshop</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tilebreaker" class="container tilebreaker">
+    <h2 class="section-title">Tile Breaker Game</h2>
+    <div class="tilebreaker-card">
+        <h3>Tile Breaker — Web Edition</h3>
+        <p>A fun web-based Tile Breaker game with responsive controls and smooth gameplay.</p>
+        <a href="https://ornate-frangipane-e9563f.netlify.app/" class="tile-btn" target="_blank" rel="noopener noreferrer">Play Tile Breaker →</a>
+        <div class="tile-badges">
+            <span class="badge tile-badge">JavaScript</span>
+            <span class="badge tile-badge">Web Game</span>
+            <span class="badge tile-badge">Canvas</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="container contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:katla.23bcg10079@vitbhopal.ac.in">katla.23bcg10079@vitbhopal.ac.in</a></p>
+    <p>GitHub: <a href="https://github.com/KatlaVishal" target="_blank">https://github.com/KatlaVishal</a></p>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Katla Vishal. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+console.log("Katla Vishal portfolio loaded.");
+// No more href override; external Tile Breaker link works now
+</script>
+
+</body>
+</html>
